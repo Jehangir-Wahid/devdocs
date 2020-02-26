@@ -2,7 +2,6 @@
 ######################
 /*.db
 .DS_Store
-.vscode
 
 # Config and output files #
 ###########################
@@ -29,3 +28,4 @@ _algolia_api_key
 /src/page-builder-migration/
 /src/guides/m1x/
 /src/mftf/
+config.bat
